@@ -44,9 +44,11 @@
 
   <div class="relative text-center px-6">
     <h2 class="text-5xl md:text-7xl font-extrabold mb-6">
-      ĐÀ LẠT 2026
+      Chim chích chòe
     </h2>
     <p class="text-lg md:text-xl mb-8 opacity-90">
+     Lớp 12.9 - THPT Huỳnh Văn Nghệ
+      
       Những ngày không thể quên
     </p>
     <a href="#story"
