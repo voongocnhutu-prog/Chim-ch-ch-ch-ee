@@ -49,7 +49,8 @@
     <p class="text-lg md:text-xl mb-8 opacity-90">
      Lớp 12.9 - THPT Huỳnh Văn Nghệ
       
-      Những ngày không thể quên
+      Chim chích chòe, đã bay thì phải chất !
+      
     </p>
     <a href="#story"
        class="px-8 py-3 bg-peachlight text-white rounded-full shadow-lg hover:scale-105 transition">
@@ -171,7 +172,10 @@
 <!-- TEAM --> 
      <section id="team" class="py-24 px-6 bg-gradient-to-r from-lavender to-peachlight text-white text-center"> 
      <h2 class="text-4xl font-bold mb-8">Chim chích chòe 12.9</h2> 
-     <p class="text-sm opacity-90"> THPT Huỳnh Văn Nghệ – Năm học 2025-2026 </p> 
+     <p class="text-sm opacity-90"> 
+       Vũ Lê Ngọc Châu 05_12.9
+       Võ Ngọc Như Tú 39_12.9
+     </p> 
       </section> <!-- FOOTER -->
       <footer class="bg-nightblue text-white text-center py-8 text-sm"> <p>Liên hệ: dalatmaidinh@gmail.com</p> 
     <p class="mt-2 opacity-70">© 2026 Đà Lạt 12.9 </p> 
