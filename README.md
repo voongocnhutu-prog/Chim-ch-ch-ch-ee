@@ -48,7 +48,7 @@
     </h2>
     <p class="text-lg md:text-xl mb-8 opacity-90">
      Lớp 12.9 - THPT Huỳnh Văn Nghệ
-      
+     <p class="text-lg md:text-xl mb-8 opacity-90">
       Chim chích chòe, đã bay thì phải chất !
       
     </p>
@@ -174,6 +174,7 @@
      <h2 class="text-4xl font-bold mb-8">Chim chích chòe 12.9</h2> 
      <p class="text-sm opacity-90"> 
        Vũ Lê Ngọc Châu 05_12.9
+       <p class="text-sm opacity-90"> 
        Võ Ngọc Như Tú 39_12.9
      </p> 
       </section> <!-- FOOTER -->
